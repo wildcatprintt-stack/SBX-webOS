@@ -1,0 +1,36 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1,
+    "prevUrl": null,
+    "nextUrl": null
+  },
+  "packages": [
+    {
+      "id": "com.streamboxkino.tv",
+      "title": "SBX",
+      "iconUri": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/icon-256.png",
+      "manifestUrl": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/com.streamboxkino.tv.manifest.json",
+      "manifest": {
+        "id": "com.streamboxkino.tv",
+        "version": "1.1.0",
+        "type": "web",
+        "title": "SBX",
+        "appDescription": "Free film and series catalogue with online players and torrents",
+        "iconUri": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/icon-256.png",
+        "sourceUrl": "https://github.com/wildcatprintt-stack/SBX-webOS",
+        "rootRequired": false,
+        "ipkUrl": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/com.streamboxkino.tv_1.1.0_all.ipk",
+        "ipkHash": {
+          "sha256": "d00e2cd7175a256d2375dc1f1822efe21af7f6db44e623b2e4719682ed593d75"
+        },
+        "ipkSize": 152118
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "shortDescription": "Free film and series catalogue with online players and torrents"
+    }
+  ]
+}
