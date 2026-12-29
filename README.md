@@ -4,7 +4,20 @@
 
 SBX is a free film and series catalogue for LG webOS TVs, made for the remote control.
 
-**[Скачать хотфикс 1.1.3 / Download hotfix 1.1.3](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.3_all.ipk)**
+**[Скачать SBX 1.1.6 / Download SBX 1.1.6](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.6_all.ipk)** — webOS 3.0 и новее / and newer
+
+## Новое в 1.1.6 / What is new
+
+- Торренты прямо на телевизоре, без сервера и компьютера: встроенный движок SBX. Фильмы MP4 и MKV, перемотка пультом, пауза, выбор серии.
+- После перемотки быстрее находит нужное место: если его нет ни у кого из подключённых, сразу ищет других раздающих.
+- На старых телевизорах заранее загружает начало и конец файла, поэтому фильм запускается с первого раза.
+- IPTV в меню: укажите адрес своего плейлиста M3U и смотрите каналы.
+- Отметка «Смотрел» с вашей оценкой, избранное, фильмы любимого актёра, поиск с опечатками.
+- У каталога три адреса: если один не отвечает, приложение само берёт следующий.
+
+Установите пакет 1.1.6 поверх старого: настройки и избранное остаются.
+
+*Torrents play on the TV itself with the built-in SBX engine (MP4 and MKV, seeking, pause, choice of an episode); after a jump it asks for other peers at once; older sets load the beginning and the end of a file first; IPTV with your own M3U playlist; "Watched" with your rating, favourites, films of an actor, search that forgives typos; three addresses of the catalogue. Install 1.1.6 over the old package.*
 
 ## Хотфикс 1.1.3 / Hotfix
 
@@ -12,9 +25,7 @@ SBX is a free film and series catalogue for LG webOS TVs, made for the remote co
 - Перед открытием каталога проверяются два адреса сайта.
 - Если каталог не открылся, на экране написана причина и строка с кодом. Пришлите фото экрана с этим кодом в [Issues](https://github.com/wildcatprintt-stack/SBX-webOS/issues).
 
-Чтобы получить эти исправления, установите пакет 1.1.3 поверх старого.
-
-*The start screen speaks the language of the TV, two addresses of the site are tried, and when the catalogue does not open the screen says why and shows a code for a report. Install 1.1.3 over the old package.*
+*The start screen speaks the language of the TV, two addresses of the site are tried, and when the catalogue does not open the screen says why and shows a code for a report.*
 
 ## Хотфикс 1.1.2 / Hotfix
 
@@ -34,7 +45,8 @@ SBX is a free film and series catalogue for LG webOS TVs, made for the remote co
 
 | Версия / Version | Файл / File | SHA-256 |
 | --- | --- | --- |
-| **1.1.3** — хотфикс / hotfix | [com.streamboxkino.tv_1.1.3_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.3_all.ipk) | `ccc9bcade0697c3e8aba02593148007cafc70904d30c335c7bed69f21fcb87f3` |
+| **1.1.6** — новая / latest | [com.streamboxkino.tv_1.1.6_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.6_all.ipk) | `d08654a88bca386bdceacb1deb4d52c554fd33933d563c1b13f15eb80c5b54c6` |
+| 1.1.3 — предыдущая / previous | [com.streamboxkino.tv_1.1.3_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.3_all.ipk) | `ccc9bcade0697c3e8aba02593148007cafc70904d30c335c7bed69f21fcb87f3` |
 | 1.1.2 — предыдущая / previous | [com.streamboxkino.tv_1.1.2_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.2_all.ipk) | `c1b4a60d8043f8d4eb699ba82ccabfd47d6ef8582db50b6cf7a436d198d5c297` |
 | 1.1.1 — предыдущая / previous | [com.streamboxkino.tv_1.1.1_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.1_all.ipk) | `13cbf285f9ea64a4f6d1d42c7fb8a1f48faa875029edc9b4b1ec2516b88ff824` |
 
@@ -54,7 +66,9 @@ SBX is a free film and series catalogue for LG webOS TVs, made for the remote co
 - Просмотр в онлайн-плеерах партнёров: Vibix, 9 Peso, CDN VideoHub, VideoSeed, VeoVeo, Kodik. Список зависит от фильма и модели телевизора: чем новее телевизор, тем он длиннее.
 - Торренты играют прямо на телевизоре через собственный движок SBX, без компьютера и флешки. Можно подключить и свой TorrServer.
 - В сериалах выбирается нужная серия. Просмотр продолжается с места остановки, есть кнопки паузы, перемотки, озвучки и следующей серии.
-- Поиск, избранное, русский и украинский языки.
+- IPTV: каналы из вашего плейлиста M3U.
+- Поиск с опечатками, избранное, отметка «Смотрел» с оценкой, фильмы актёра.
+- Языки: русский, украинский, английский, польский.
 - Раздел «Поддержка»: сообщить о проблеме одним нажатием или написать в Telegram.
 
 ## Какие телевизоры подходят / Supported TVs
@@ -65,9 +79,9 @@ SBX is a free film and series catalogue for LG webOS TVs, made for the remote co
 | 4.x–6.x | 2018–2021 | То же, плюс большинство онлайн-плееров |
 | 22 и новее / and newer | 2022+ | Всё, включая CDN VideoHub; VeoVeo — на самых новых |
 
-На настоящем телевизоре проверено пользователем: LG OLED65A26LA — пакет установился, торренты 4K с HDR10+ играют через движок SBX. Хотфикс 1.1.2 проверен в современном браузере в режиме телевизора, отзыва с телевизора о нём ещё нет. Остальные строки таблицы составлены по возможностям браузеров LG. Напишите в [Issues](https://github.com/wildcatprintt-stack/SBX-webOS/issues), как работает на вашей модели.
+На настоящем телевизоре проверено пользователем: LG OLED65A26LA — пакет установился, торренты 4K с HDR10+ играют через движок SBX. Остальные строки таблицы составлены по возможностям браузеров LG. Напишите в [Issues](https://github.com/wildcatprintt-stack/SBX-webOS/issues), как работает на вашей модели.
 
-Confirmed by a user on an LG OLED65A26LA: the package installs, 4K HDR10+ torrents play with the SBX engine. Hotfix 1.1.2 was checked in a modern browser in TV mode, not yet on a TV. Reports are welcome.
+Confirmed by a user on an LG OLED65A26LA: the package installs, 4K HDR10+ torrents play with the SBX engine. Reports are welcome.
 
 ## Как установить / Installation
 
@@ -92,13 +106,13 @@ https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/apps.json
 
 1. Установите на телевизоре из LG Content Store приложение **Developer Mode**, войдите с учётной записью LG Developer и включите **Dev Mode Status** и **Key Server**.
 2. На компьютере установите [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) и добавьте в нём телевизор. Компьютер и телевизор должны быть в одной сети.
-3. Скачайте [com.streamboxkino.tv_1.1.3_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.3_all.ipk) и установите его в разделе приложений.
+3. Скачайте [com.streamboxkino.tv_1.1.6_all.ipk](https://github.com/wildcatprintt-stack/SBX-webOS/raw/main/com.streamboxkino.tv_1.1.6_all.ipk) и установите его в разделе приложений.
 4. Откройте **SBX** на телевизоре.
 
 То же из командной строки (LG webOS CLI), если телевизор добавлен под именем `tv`:
 
 ```
-ares-install -d tv com.streamboxkino.tv_1.1.3_all.ipk
+ares-install -d tv com.streamboxkino.tv_1.1.6_all.ipk
 ares-launch -d tv com.streamboxkino.tv
 ```
 

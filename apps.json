@@ -15,18 +15,18 @@
       "manifestUrl": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/com.streamboxkino.tv.manifest.json",
       "manifest": {
         "id": "com.streamboxkino.tv",
-        "version": "1.1.3",
+        "version": "1.1.6",
         "type": "web",
         "title": "SBX",
         "appDescription": "Free film and series catalogue with online players and torrents",
         "iconUri": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/icon-256.png",
         "sourceUrl": "https://github.com/wildcatprintt-stack/SBX-webOS",
         "rootRequired": false,
-        "ipkUrl": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/com.streamboxkino.tv_1.1.3_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/wildcatprintt-stack/SBX-webOS/main/com.streamboxkino.tv_1.1.6_all.ipk",
         "ipkHash": {
-          "sha256": "ccc9bcade0697c3e8aba02593148007cafc70904d30c335c7bed69f21fcb87f3"
+          "sha256": "d08654a88bca386bdceacb1deb4d52c554fd33933d563c1b13f15eb80c5b54c6"
         },
-        "ipkSize": 153972
+        "ipkSize": 180656
       },
       "pool": "main",
       "category": "multimedia",
